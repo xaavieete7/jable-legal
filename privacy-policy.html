@@ -150,6 +150,7 @@
   <p><strong>What others can see:</strong> your username and your reviews: stars, answers, tip, the conditions of the day, and the visit <strong>date and time of day</strong> (for example "morning"). The <strong>exact time</strong> of your visit is private: only you and our server processes can read it. Your visits, reports, blocks and proposals are not shown to other users. If a beach you proposed is approved, the beach becomes public but your name is not shown with it.</p>
   <p><strong>Location:</strong> the app only uses it while it is open and you have granted the permission: when you tap "My location" on the map to centre it and, when the app opens, to check whether you are at a beach you have not rated yet and ask you about it. That location is processed on your device and is not sent to our servers. <strong>One exception:</strong> when you propose a beach and tap "I'm here", that position is sent to our server as the position of the proposed beach. The app does not use your location in the background. If you deny the permission, the app works normally.</p>
   <p><strong>Notifications:</strong> if you tap "Remind me later", the app schedules a local notification on your device about 3 hours later, to remind you to rate the beach. The permission is requested at that moment. We do not use push notifications and no data is sent for this. If you deny the permission, the app works normally.</p>
+  <p><strong>Translations:</strong> if you tap "See translation" on a review, the text of that review comment is sent to DeepL to translate it. Only that text is sent: no data about you or about the author. We keep the translation so the same text does not have to be sent again. Nothing is sent if you don't tap it.</p>
   <p>We don't use any analytics, advertising or tracking tools.</p>
 
   <h2>3. How we use it</h2>
@@ -189,6 +190,7 @@
   <ul>
     <li><strong>Supabase</strong> — database and authentication.</li>
     <li><strong>Brevo</strong> (Sendinblue SAS, France) — sends moderation alerts to the owner. The alerts contain only the type of alert, a record number and a link: no user content, usernames or emails.</li>
+    <li><strong>DeepL</strong> (DeepL SE, Germany) — translates a review comment when someone taps "See translation". It receives only the text of the comment, no user data.</li>
     <li><strong>Sign in with Apple / Google</strong> — if you use them to sign in, their privacy policies apply.</li>
     <li><strong>Open-Meteo</strong> — weather and marine forecasts and the conditions of a visit. Only beach coordinates and dates are sent, never your data.</li>
     <li><strong>Maps</strong> — Apple Maps on iOS and Google Maps on Android display the map and open "Directions". Apple's and Google's policies apply.</li>
@@ -238,6 +240,7 @@
   <p><strong>Qué ven los demás:</strong> tu nombre de usuario y tus reseñas: estrellas, respuestas, consejo, las condiciones del día y la <strong>fecha y franja del día</strong> de la visita (por ejemplo «por la mañana»). La <strong>hora exacta</strong> de tu visita es privada: solo la ves tú y los procesos de nuestro servidor. Tus visitas, denuncias, bloqueos y propuestas no se muestran a otros usuarios. Si se aprueba una playa que propusiste, la playa pasa a ser pública, pero tu nombre no aparece con ella.</p>
   <p><strong>Ubicación:</strong> la app solo la usa mientras está abierta y tú has dado el permiso: al pulsar «Mi ubicación» para centrar el mapa y, al abrir la app, para comprobar si estás en una playa que aún no has puntuado y preguntártelo. Esa ubicación se procesa en tu dispositivo y no se envía a nuestros servidores. <strong>Una excepción:</strong> cuando propones una playa y pulsas «Estoy aquí», esa posición se envía a nuestro servidor como la posición de la playa propuesta. La app no usa la ubicación en segundo plano. Si deniegas el permiso, la app funciona con normalidad.</p>
   <p><strong>Notificaciones:</strong> si pulsas «Recuérdamelo luego», la app programa un aviso local en tu dispositivo unas 3 horas después para recordarte puntuar la playa. El permiso se pide en ese momento. No usamos notificaciones push ni enviamos datos para ello. Si deniegas el permiso, la app funciona con normalidad.</p>
+  <p><strong>Traducciones:</strong> si pulsas «Ver traducción» en una reseña, el texto del comentario de esa reseña se envía a DeepL para traducirlo. Solo se envía ese texto: ningún dato tuyo ni de su autor. Guardamos la traducción para no tener que enviar el mismo texto otra vez. Si no lo pulsas, no se envía nada.</p>
   <p>No usamos herramientas de analítica, publicidad ni seguimiento.</p>
 
   <h2>3. Para qué los usamos</h2>
@@ -277,6 +280,7 @@
   <ul>
     <li><strong>Supabase</strong> — base de datos y autenticación.</li>
     <li><strong>Brevo</strong> (Sendinblue SAS, Francia) — envía al titular los avisos de moderación. Los avisos solo contienen el tipo de aviso, un número de registro y un enlace: ningún contenido, nombre de usuario ni correo.</li>
+    <li><strong>DeepL</strong> (DeepL SE, Alemania) — traduce el comentario de una reseña cuando alguien pulsa «Ver traducción». Solo recibe el texto del comentario, ningún dato de usuario.</li>
     <li><strong>Sign in with Apple / Google</strong> — si los usas para iniciar sesión, se aplican sus políticas de privacidad.</li>
     <li><strong>Open-Meteo</strong> — previsión meteorológica y marina, y condiciones de una visita. Solo se envían las coordenadas de las playas y fechas, nunca datos tuyos.</li>
     <li><strong>Mapas</strong> — Apple Maps en iOS y Google Maps en Android muestran el mapa, y también se usan para abrir «Cómo llegar». Se aplican las políticas de Apple y Google.</li>
@@ -326,6 +330,7 @@
   <p><strong>Was andere sehen:</strong> deinen Benutzernamen und deine Bewertungen: Sterne, Antworten, Tipp, die Bedingungen des Tages sowie <strong>Datum und Tageszeit</strong> des Besuchs (z. B. „morgens“). Die <strong>genaue Uhrzeit</strong> deines Besuchs ist privat: Nur du und die Prozesse unseres Servers können sie lesen. Deine Besuche, Meldungen, Blockierungen und Vorschläge werden anderen Nutzern nicht angezeigt. Wird ein von dir vorgeschlagener Strand freigegeben, ist der Strand öffentlich, dein Name wird aber nicht mit ihm angezeigt.</p>
   <p><strong>Standort:</strong> Die App nutzt ihn nur, solange sie geöffnet ist und du die Berechtigung erteilt hast: wenn du auf „Mein Standort“ tippst, um die Karte zu zentrieren, und beim Öffnen der App, um zu prüfen, ob du an einem noch nicht bewerteten Strand bist, und dich danach zu fragen. Dieser Standort wird auf deinem Gerät verarbeitet und nicht an unsere Server gesendet. <strong>Eine Ausnahme:</strong> Wenn du einen Strand vorschlägst und auf „Ich bin hier“ tippst, wird diese Position als Position des vorgeschlagenen Strandes an unseren Server gesendet. Die App nutzt den Standort nicht im Hintergrund. Wenn du die Berechtigung verweigerst, funktioniert die App normal.</p>
   <p><strong>Benachrichtigungen:</strong> Wenn du auf „Später erinnern“ tippst, plant die App auf deinem Gerät etwa 3 Stunden später eine lokale Benachrichtigung, die dich ans Bewerten des Strands erinnert. Die Berechtigung wird in diesem Moment abgefragt. Wir verwenden keine Push-Benachrichtigungen und senden dafür keine Daten. Wenn du die Berechtigung verweigerst, funktioniert die App normal.</p>
+  <p><strong>Übersetzungen:</strong> Wenn du bei einer Bewertung auf „Übersetzung anzeigen“ tippst, wird der Text des Kommentars dieser Bewertung zum Übersetzen an DeepL gesendet. Gesendet wird nur dieser Text: keine Daten über dich oder die Person, die ihn geschrieben hat. Wir speichern die Übersetzung, damit derselbe Text nicht erneut gesendet werden muss. Wenn du nicht darauf tippst, wird nichts gesendet.</p>
   <p>Wir verwenden keine Analyse-, Werbe- oder Tracking-Tools.</p>
 
   <h2>3. Wofür wir sie nutzen</h2>
@@ -365,6 +370,7 @@
   <ul>
     <li><strong>Supabase</strong> — Datenbank und Authentifizierung.</li>
     <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) — sendet dem Inhaber Moderationshinweise. Diese enthalten nur die Art des Hinweises, eine Datensatznummer und einen Link: keine Inhalte, Benutzernamen oder E-Mail-Adressen.</li>
+    <li><strong>DeepL</strong> (DeepL SE, Deutschland) — übersetzt den Kommentar einer Bewertung, wenn jemand auf „Übersetzung anzeigen“ tippt. DeepL erhält nur den Text des Kommentars, keine Nutzerdaten.</li>
     <li><strong>Mit Apple / Google anmelden</strong> — wenn du sie zur Anmeldung nutzt, gelten deren Datenschutzrichtlinien.</li>
     <li><strong>Open-Meteo</strong> — Wetter- und Meeresvorhersagen sowie die Bedingungen eines Besuchs. Es werden nur die Koordinaten der Strände und Daten gesendet, nie deine Daten.</li>
     <li><strong>Karten</strong> — Apple Maps auf iOS und Google Maps auf Android zeigen die Karte an und öffnen die Route. Es gelten die Richtlinien von Apple und Google.</li>
